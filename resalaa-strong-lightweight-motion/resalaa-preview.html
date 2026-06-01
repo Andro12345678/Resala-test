@@ -1,0 +1,1977 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>دروس تقوية مصر الجديدة | جمعية رسالة للأعمال الخيرية</title>
+    <meta
+      name="description"
+      content="تجربة تطوعية تعليمية تابعة لجمعية رسالة للأعمال الخيرية - فرع مصر الجديدة."
+    />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700,600,500&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --primary-red: #9a0002;
+        --cream-bg: #efe6dd;
+        --black: #111111;
+        --white: #ffffff;
+        --card-bg: rgba(255, 255, 255, 0.62);
+        --border-color: rgba(154, 0, 2, 0.15);
+        --shadow-red: rgba(154, 0, 2, 0.18);
+        --hover-red: #c40003;
+        --soft-text: #6b6b6b;
+        --page-bg: var(--cream-bg);
+        --surface: rgba(255, 255, 255, 0.72);
+        --surface-strong: rgba(255, 255, 255, 0.9);
+        --ink: var(--black);
+        --muted: var(--soft-text);
+        --hairline: rgba(17, 17, 17, 0.11);
+        --soft-shadow: 0 22px 70px rgba(17, 17, 17, 0.1);
+        --font-display: "Clash Display", "Plus Jakarta Sans", system-ui, sans-serif;
+        --font-body: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      html[data-theme="dark"] {
+        color-scheme: dark;
+        --page-bg: #111111;
+        --surface: rgba(255, 255, 255, 0.06);
+        --surface-strong: rgba(255, 255, 255, 0.1);
+        --ink: #ffffff;
+        --muted: rgba(255, 255, 255, 0.68);
+        --hairline: rgba(255, 255, 255, 0.12);
+        --card-bg: rgba(255, 255, 255, 0.05);
+        --border-color: rgba(255, 255, 255, 0.1);
+        --soft-shadow: 0 24px 80px rgba(0, 0, 0, 0.32);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 7rem;
+        overflow-x: hidden;
+        background: var(--page-bg);
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        overflow-x: hidden;
+        background: var(--page-bg);
+        color: var(--ink);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        line-height: 1.8;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body::before {
+        pointer-events: none;
+        position: fixed;
+        inset: 0;
+        z-index: -2;
+        content: "";
+        background:
+          radial-gradient(circle at 16% 8%, rgba(154, 0, 2, 0.16), transparent 28rem),
+          radial-gradient(circle at 84% 18%, rgba(17, 17, 17, 0.12), transparent 30rem),
+          linear-gradient(180deg, var(--page-bg), color-mix(in srgb, var(--page-bg) 84%, var(--white)) 46%, var(--page-bg));
+      }
+
+      body::after {
+        pointer-events: none;
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 120;
+        height: 3px;
+        content: "";
+        transform: scaleX(var(--scroll-progress, 0));
+        transform-origin: right center;
+        background: linear-gradient(90deg, transparent, rgba(154, 0, 2, 0.92), rgba(255, 255, 255, 0.55));
+        box-shadow: 0 0 18px rgba(154, 0, 2, 0.38);
+      }
+
+      html[data-theme="dark"] body::before {
+        background:
+          radial-gradient(circle at 15% 10%, rgba(154, 0, 2, 0.24), transparent 30rem),
+          radial-gradient(circle at 82% 12%, rgba(239, 230, 221, 0.1), transparent 28rem),
+          linear-gradient(180deg, #111111, #151210 48%, #111111);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      a {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      figure {
+        margin: 0;
+      }
+
+      .site {
+        min-height: 100vh;
+        overflow: hidden;
+        background:
+          linear-gradient(90deg, rgba(154, 0, 2, 0.05) 0 1px, transparent 1px),
+          linear-gradient(0deg, rgba(154, 0, 2, 0.04) 0 1px, transparent 1px);
+        background-size: 92px 92px;
+      }
+
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+        padding: 1rem;
+      }
+
+      .nav-inner {
+        display: flex;
+        width: min(100%, 78rem);
+        min-height: 4.75rem;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin: 0 auto;
+        border: 1px solid var(--hairline);
+        border-radius: 999px;
+        padding: 0.65rem 0.8rem;
+        background: color-mix(in srgb, var(--surface-strong) 58%, transparent);
+        box-shadow: 0 12px 36px rgba(17, 17, 17, 0.06);
+        backdrop-filter: blur(6px) saturate(1.03);
+        transition: background 240ms ease, box-shadow 240ms ease, backdrop-filter 240ms ease, border-color 240ms ease;
+      }
+
+      html.is-scrolled .nav-inner {
+        border-color: color-mix(in srgb, var(--hairline) 72%, rgba(154, 0, 2, 0.18));
+        background: color-mix(in srgb, var(--surface-strong) 86%, transparent);
+        box-shadow: var(--soft-shadow);
+        backdrop-filter: blur(10px) saturate(1.06);
+      }
+
+      .brand {
+        display: flex;
+        min-width: 0;
+        align-items: center;
+        gap: 0.8rem;
+      }
+
+      .logo {
+        width: 3rem;
+        height: 3rem;
+        flex: 0 0 auto;
+        overflow: hidden;
+        border: 1px solid rgba(154, 0, 2, 0.12);
+        border-radius: 999px;
+        background: #fff;
+        box-shadow: 0 10px 26px rgba(17, 17, 17, 0.12);
+        animation: logoFloat 5.5s ease-in-out infinite;
+      }
+
+      .logo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        padding: 0.18rem;
+      }
+
+      .logo::after {
+        content: none;
+      }
+
+      .brand strong,
+      .brand span {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .brand strong {
+        color: var(--ink);
+        font-size: 1rem;
+        font-weight: 900;
+        line-height: 1.2;
+      }
+
+      .brand span {
+        color: var(--muted);
+        font-size: 0.74rem;
+        font-weight: 700;
+      }
+
+      .links,
+      .actions,
+      .hero-actions,
+      .final-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+      }
+
+      .links a {
+        border-radius: 999px;
+        padding: 0.72rem 1rem;
+        color: var(--muted);
+        font-size: 0.88rem;
+        font-weight: 800;
+        transition: 180ms ease;
+      }
+
+      .links a:hover {
+        background: rgba(154, 0, 2, 0.08);
+        color: var(--ink);
+        transform: translateY(-1px);
+      }
+
+      .round {
+        display: inline-flex;
+        min-height: 2.8rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        border: 1px solid var(--hairline);
+        border-radius: 999px;
+        padding: 0 0.95rem;
+        color: var(--ink);
+        font-size: 0.82rem;
+        font-weight: 900;
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        box-shadow: 0 10px 26px rgba(17, 17, 17, 0.08);
+        transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, box-shadow 180ms ease;
+        cursor: pointer;
+        transform: translate3d(var(--mx, 0px), var(--my, 0px), 0);
+      }
+
+      .round:hover {
+        transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(-2px);
+        border-color: rgba(154, 0, 2, 0.28);
+      }
+
+      .round.icon {
+        width: 2.8rem;
+        padding: 0;
+      }
+
+      .join,
+      .soft,
+      .dock a {
+        position: relative;
+        isolation: isolate;
+        display: inline-flex;
+        min-height: 3.15rem;
+        align-items: center;
+        justify-content: center;
+        gap: 0.72rem;
+        overflow: hidden;
+        border-radius: 999px;
+        font-size: 0.95rem;
+        font-weight: 900;
+        line-height: 1;
+        transform: translate3d(var(--mx, 0px), var(--my, 0px), 0);
+        transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+        will-change: transform;
+      }
+
+      .join {
+        min-width: 10.4rem;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 0 1.05rem 0 1.35rem;
+        color: #fff;
+        background:
+          radial-gradient(circle at 18% 15%, rgba(255, 255, 255, 0.18), transparent 34%),
+          linear-gradient(135deg, #111111, #1a1a1a);
+        box-shadow: 0 0 25px rgba(154, 0, 2, 0.45), 0 18px 44px rgba(17, 17, 17, 0.18);
+        animation: joinPulse 3s ease-in-out infinite;
+      }
+
+      .join::before {
+        position: absolute;
+        inset: 1px;
+        z-index: -1;
+        content: "";
+        border-radius: inherit;
+        background: linear-gradient(105deg, transparent 10%, rgba(154, 0, 2, 0.78), transparent 72%);
+        opacity: 0;
+        transition: opacity 200ms ease;
+      }
+
+      .join::after {
+        position: absolute;
+        inset: -44% auto -44% -24%;
+        z-index: 1;
+        width: 38%;
+        content: "";
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+        filter: blur(8px);
+        transform: translateX(-170%) skewX(-18deg);
+        animation: joinShine 3.4s ease-in-out infinite;
+      }
+
+      .join:hover {
+        transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(-2px) scale(1.03);
+        box-shadow: 0 0 34px rgba(154, 0, 2, 0.55), 0 22px 54px rgba(17, 17, 17, 0.22);
+      }
+
+      .join:hover::before {
+        opacity: 1;
+      }
+
+      .join i {
+        display: inline-flex;
+        width: 2.08rem;
+        height: 2.08rem;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.1);
+        font-style: normal;
+        transition: 180ms ease;
+      }
+
+      .join:hover i {
+        transform: translateX(-5px) rotate(-12deg);
+        background: var(--primary-red);
+      }
+
+      .join-label {
+        display: grid;
+        overflow: hidden;
+        line-height: 1.12;
+      }
+
+      .join-label span {
+        grid-area: 1 / 1;
+        transition: transform 240ms ease, opacity 240ms ease;
+      }
+
+      .join-hover {
+        opacity: 0;
+        transform: translateY(112%);
+      }
+
+      .join:hover .join-default {
+        opacity: 0;
+        transform: translateY(-112%);
+      }
+
+      .join:hover .join-hover {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @keyframes joinDefaultCycle {
+        0%,
+        46%,
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
+        57%,
+        88% {
+          opacity: 0;
+          transform: translateY(-112%);
+        }
+      }
+
+      @keyframes joinHoverCycle {
+        0%,
+        46%,
+        100% {
+          opacity: 0;
+          transform: translateY(112%);
+        }
+
+        57%,
+        88% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .join-ripple {
+        pointer-events: none;
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        border-radius: inherit;
+        opacity: 0;
+        transform: scale(0.55);
+        background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.54), rgba(154, 0, 2, 0.3) 34%, transparent 68%);
+      }
+
+      .join i,
+      .join-label {
+        position: relative;
+        z-index: 2;
+      }
+
+      .join.is-success {
+        animation: successFlash 300ms ease both;
+      }
+
+      .join.is-success .join-ripple {
+        animation: clickRipple 300ms ease both;
+      }
+
+      .join:focus-visible,
+      .soft:focus-visible,
+      .round:focus-visible {
+        outline: 3px solid rgba(154, 0, 2, 0.28);
+        outline-offset: 4px;
+      }
+
+      .soft,
+      .dock a:first-child {
+        border: 1px solid var(--hairline);
+        padding: 0 1.25rem;
+        color: var(--ink);
+        background: color-mix(in srgb, var(--surface) 88%, transparent);
+        box-shadow: 0 14px 34px rgba(17, 17, 17, 0.08);
+        transform: translate3d(var(--mx, 0px), var(--my, 0px), 0);
+      }
+
+      .soft:hover,
+      .dock a:first-child:hover {
+        transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(-2px) scale(1.02);
+        border-color: rgba(154, 0, 2, 0.26);
+      }
+
+      .soft.is-contact-tease,
+      .dock a:first-child.is-contact-tease {
+        transform-origin: center;
+        animation: contactTease 780ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+      }
+
+      .hero {
+        position: relative;
+        padding: 5.5rem 1rem 6rem;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        position: absolute;
+        inset: 4rem max(1rem, calc((100vw - 78rem) / 2)) auto;
+        height: 22rem;
+        content: "";
+        border-radius: 999px;
+        background: radial-gradient(circle, rgba(154, 0, 2, 0.18), transparent 64%);
+        filter: blur(18px);
+      }
+
+      .hero::after {
+        position: absolute;
+        inset: 18% auto auto 8%;
+        width: 13rem;
+        height: 13rem;
+        content: "";
+        border-radius: 999px;
+        opacity: 0.28;
+        background: radial-gradient(circle, rgba(154, 0, 2, 0.34), transparent 68%);
+        filter: blur(10px);
+        animation: heroOrb 9s ease-in-out infinite alternate;
+      }
+
+      .hero-ambient {
+        display: none;
+      }
+
+      .title-glow {
+        position: absolute;
+        inset: 8rem 8% auto auto;
+        width: min(48vw, 34rem);
+        height: min(36vw, 24rem);
+        border-radius: 999px;
+        opacity: 0.42;
+        background: radial-gradient(circle, rgba(154, 0, 2, 0.25), transparent 67%);
+        filter: blur(18px);
+        animation: ambientGlow 8s ease-in-out infinite alternate;
+      }
+
+      .sword-trail {
+        position: absolute;
+        inset: 5rem -8vw auto;
+        width: 116vw;
+        height: 28rem;
+        opacity: 0.62;
+      }
+
+      .trail-core,
+      .trail-glow {
+        fill: none;
+        stroke: var(--primary-red);
+        stroke-linecap: round;
+        stroke-dasharray: 520;
+        stroke-dashoffset: 520;
+        animation: swordTrace 8.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+
+      .trail-core {
+        stroke-width: 1.15;
+        opacity: 0.32;
+      }
+
+      .trail-glow {
+        stroke-width: 8;
+        opacity: 0.12;
+        filter: url(#trailGlow);
+      }
+
+      .trail-delay {
+        animation-delay: 3.8s;
+      }
+
+      .hero-grid {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        width: min(100%, 78rem);
+        grid-template-columns: minmax(0, 1.02fr) minmax(20rem, 0.82fr);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 5rem);
+        margin: 0 auto;
+      }
+
+      .eyebrow,
+      .section-eyebrow,
+      .card-eyebrow {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        overflow: hidden;
+        color: var(--primary-red);
+        font-size: 0.78rem;
+        font-weight: 900;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::after,
+      .section-eyebrow::after {
+        position: absolute;
+        inset: 0 auto 0 -35%;
+        width: 28%;
+        content: "";
+        background: linear-gradient(90deg, transparent, rgba(154, 0, 2, 0.28), transparent);
+        transform: skewX(-18deg);
+        animation: labelScan 4.8s ease-in-out infinite;
+      }
+
+      .eyebrow {
+        border: 1px solid rgba(154, 0, 2, 0.16);
+        border-radius: 999px;
+        padding: 0.55rem 0.85rem;
+        background: rgba(255, 255, 255, 0.42);
+      }
+
+      html[data-theme="dark"] .eyebrow {
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      h1,
+      h2 {
+        color: var(--ink);
+        font-family: var(--font-display);
+        font-weight: 700;
+        letter-spacing: 0;
+        text-wrap: balance;
+      }
+
+      h1 {
+        position: relative;
+        max-width: 48rem;
+        margin: 1.1rem 0 0;
+        font-size: clamp(3rem, 8vw, 6rem);
+        line-height: 0.98;
+      }
+
+      h1::before {
+        position: absolute;
+        inset: -0.22em -0.08em;
+        z-index: -1;
+        content: "";
+        border-radius: 999px;
+        opacity: 0.3;
+        background: radial-gradient(circle at 50% 50%, rgba(154, 0, 2, 0.25), transparent 66%);
+        filter: blur(14px);
+        animation: ambientGlow 7s ease-in-out infinite alternate;
+      }
+
+      h1::after {
+        pointer-events: none;
+        position: absolute;
+        inset: 12% -8%;
+        content: "";
+        opacity: 0.12;
+        transform: translateX(120%) skewX(-15deg);
+        background: linear-gradient(90deg, transparent, rgba(154, 0, 2, 0.9), transparent);
+        animation: titleSweep 6.5s ease-in-out infinite;
+      }
+
+      .lead {
+        max-width: 42rem;
+        margin: 1.4rem 0 0;
+        color: var(--muted);
+        font-size: clamp(1rem, 1.9vw, 1.28rem);
+        font-weight: 700;
+        line-height: 1.9;
+      }
+
+      .hero-actions {
+        flex-wrap: wrap;
+        margin-top: 2rem;
+      }
+
+      .note {
+        width: min(100%, 35rem);
+        margin-top: 2rem;
+        border: 1px solid var(--hairline);
+        border-radius: 1.7rem;
+        padding: 1.25rem;
+        background: color-mix(in srgb, var(--surface) 76%, transparent);
+        box-shadow: 0 16px 44px rgba(17, 17, 17, 0.08);
+      }
+
+      .note span {
+        color: var(--primary-red);
+        font-size: 0.76rem;
+        font-weight: 900;
+        letter-spacing: 0.34em;
+      }
+
+      .note p {
+        margin: 0.45rem 0 0;
+        color: var(--ink);
+        font-size: 1.1rem;
+        font-weight: 900;
+        line-height: 1.7;
+      }
+
+      .visual {
+        position: relative;
+        min-height: clamp(28rem, 54vw, 39rem);
+      }
+
+      .main-img,
+      .mini-img,
+      .gallery-card {
+        position: absolute;
+        overflow: hidden;
+        border: 1px solid var(--hairline);
+        background: var(--surface);
+        box-shadow: var(--soft-shadow);
+        transform: translateZ(0);
+      }
+
+      .main-img {
+        inset: 2rem 0 3rem 2rem;
+        border-radius: 2.4rem;
+      }
+
+      .mini-img {
+        width: min(48%, 16rem);
+        height: 13rem;
+        border-radius: 1.7rem;
+      }
+
+      .mini-one {
+        inset: auto auto 0 0;
+      }
+
+      .mini-two {
+        inset: 0 1rem auto auto;
+      }
+
+      .main-img img,
+      .mini-img img,
+      .gallery-card img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: saturate(1.05) contrast(1.04) brightness(1.02);
+      }
+
+      .main-img img {
+        animation: imageBreath 10s ease-in-out infinite alternate;
+      }
+
+      .mini-img img {
+        animation: imageBreath 12s ease-in-out infinite alternate;
+      }
+
+      .visual.is-visible .main-img {
+        animation: cardFloat 8.5s ease-in-out infinite alternate;
+      }
+
+      .visual.is-visible .mini-one {
+        animation: miniFloatOne 7.5s ease-in-out infinite alternate;
+      }
+
+      .visual.is-visible .mini-two {
+        animation: miniFloatTwo 8s ease-in-out infinite alternate;
+      }
+
+      .main-img,
+      .mini-img,
+      .gallery-card {
+        background:
+          radial-gradient(circle at 22% 18%, rgba(154, 0, 2, 0.14), transparent 18rem),
+          linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(239, 230, 221, 0.52)),
+          linear-gradient(90deg, rgba(154, 0, 2, 0.05) 1px, transparent 1px),
+          linear-gradient(0deg, rgba(154, 0, 2, 0.04) 1px, transparent 1px);
+        background-size: auto, auto, 42px 42px, 42px 42px;
+      }
+
+      .main-img::before,
+      .mini-img::before {
+        content: none;
+      }
+
+      .main-img::after {
+        content: none;
+      }
+
+      .mini-one::after,
+      .mini-two::after {
+        position: absolute;
+        inset: auto 1rem 1rem;
+        color: var(--text);
+        font-size: 1.15rem;
+        font-weight: 950;
+      }
+
+      .mini-one::after {
+        content: none;
+      }
+
+      .mini-two::after {
+        content: none;
+      }
+
+      .img-overlay {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(135deg, rgba(154, 0, 2, 0.2), transparent 42%),
+          linear-gradient(to top, rgba(17, 17, 17, 0.44), transparent 58%);
+        mix-blend-mode: multiply;
+      }
+
+      .section {
+        padding: clamp(4.5rem, 9vw, 8rem) 1rem;
+        content-visibility: auto;
+        contain-intrinsic-size: auto 680px;
+      }
+
+      .wrap,
+      .impact-grid {
+        width: min(100%, 78rem);
+        margin: 0 auto;
+      }
+
+      .section-head {
+        max-width: 46rem;
+      }
+
+      .section-head h2,
+      .final h2 {
+        margin: 0.8rem 0 0;
+        font-size: clamp(2.25rem, 5vw, 4.5rem);
+        line-height: 1.05;
+      }
+
+      .section-head p,
+      .final p {
+        max-width: 43rem;
+        margin: 1rem 0 0;
+        color: var(--muted);
+        font-weight: 700;
+        line-height: 1.85;
+      }
+
+      .feature-grid,
+      .stats-grid {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .feature-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 2.2rem;
+      }
+
+      .card,
+      .committee,
+      .stat,
+      .final {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid var(--hairline);
+        border-radius: 1.5rem;
+        background: color-mix(in srgb, var(--surface) 88%, transparent);
+        box-shadow: var(--soft-shadow);
+        transition: transform 190ms ease, border-color 190ms ease;
+      }
+
+      .card > *,
+      .committee > *,
+      .stat > *,
+      .final > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      .card:hover,
+      .committee:hover,
+      .stat:hover {
+        transform: translateY(-6px) scale(1.015);
+        border-color: rgba(154, 0, 2, 0.26);
+      }
+
+      .card::after,
+      .stat::after {
+        position: absolute;
+        right: 1.2rem;
+        bottom: 1rem;
+        left: 1.2rem;
+        height: 2px;
+        content: "";
+        border-radius: 999px;
+        opacity: 0;
+        transform: scaleX(0.55);
+        background: linear-gradient(90deg, transparent, rgba(154, 0, 2, 0.72), transparent);
+        transition: opacity 220ms ease, transform 220ms ease;
+      }
+
+      .card:hover::after,
+      .stat:hover::after {
+        opacity: 1;
+        transform: scaleX(1);
+      }
+
+      .card::before,
+      .committee::before,
+      .stat::before,
+      .final::before {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        content: "";
+        opacity: 0;
+        transform: translateX(115%) skewX(-18deg);
+        background: linear-gradient(110deg, transparent 18%, rgba(255, 255, 255, 0.22), transparent 58%);
+        transition: opacity 180ms ease;
+      }
+
+      .card:hover::before,
+      .committee:hover::before,
+      .stat:hover::before,
+      .final:hover::before {
+        opacity: 1;
+        animation: cardSweep 760ms ease both;
+      }
+
+      .card,
+      .committee,
+      .stat {
+        padding: clamp(1.2rem, 3vw, 2rem);
+      }
+
+      .card h3,
+      .committee h3,
+      .gallery-card h3 {
+        margin: 1rem 0 0;
+        color: var(--ink);
+        font-size: 1.35rem;
+        font-weight: 900;
+        line-height: 1.3;
+      }
+
+      .card p,
+      .committee p,
+      .gallery-card p {
+        margin: 0.7rem 0 0;
+        color: var(--muted);
+        font-weight: 700;
+        line-height: 1.8;
+      }
+
+      .icon-tile {
+        display: inline-flex;
+        width: 3rem;
+        height: 3rem;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(154, 0, 2, 0.14);
+        border-radius: 1rem;
+        color: var(--primary-red);
+        background: rgba(154, 0, 2, 0.07);
+        font-weight: 900;
+        transition: transform 220ms ease, background 220ms ease, border-color 220ms ease;
+        animation: iconFloat 4.8s ease-in-out infinite;
+      }
+
+      .card:hover .icon-tile,
+      .committee:hover .icon-tile {
+        animation-play-state: paused;
+        transform: translateY(-2px) rotate(-3deg);
+        border-color: rgba(154, 0, 2, 0.24);
+        background: rgba(154, 0, 2, 0.1);
+      }
+
+      .impact-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.78fr) minmax(0, 1fr);
+        gap: clamp(2rem, 5vw, 5rem);
+        align-items: end;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .stat strong {
+        display: block;
+        color: var(--primary-red);
+        font-family: var(--font-display);
+        font-size: clamp(2.3rem, 5vw, 4.2rem);
+        line-height: 1;
+      }
+
+      .stat.is-counting strong {
+        animation: statPop 620ms ease both;
+      }
+
+      .stat span {
+        display: block;
+        margin-top: 0.75rem;
+        color: var(--muted);
+        font-weight: 900;
+      }
+
+      .bento {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 1rem;
+        margin-top: 2.2rem;
+      }
+
+      .wide {
+        grid-column: span 7;
+      }
+
+      .tight {
+        grid-column: span 5;
+      }
+
+      .committee {
+        min-height: 22rem;
+        position: relative;
+        display: grid;
+        align-content: space-between;
+        overflow: hidden;
+      }
+
+      .committee::after {
+        position: absolute;
+        width: 11rem;
+        height: 11rem;
+        content: "";
+        border-radius: 999px;
+        background: rgba(154, 0, 2, 0.08);
+        filter: blur(22px);
+        transform: translate(-30%, 20%);
+      }
+
+      .committee > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      .committee ul {
+        display: grid;
+        gap: 0.55rem;
+        padding: 0;
+        margin: 1.5rem 0 0;
+        list-style: none;
+      }
+
+      .committee li {
+        color: var(--muted);
+        font-size: 0.95rem;
+        font-weight: 800;
+        line-height: 1.7;
+      }
+
+      .marquee {
+        width: 100%;
+        margin-top: 2.4rem;
+        overflow: hidden;
+        mask-image: linear-gradient(to right, transparent, black 7%, black 93%, transparent);
+      }
+
+      .marquee-track {
+        display: flex;
+        width: max-content;
+        gap: 1rem;
+        direction: ltr;
+        animation: marquee 42s linear infinite;
+      }
+
+      .gallery-card {
+        position: relative;
+        flex: 0 0 min(76vw, 22rem);
+        height: clamp(20rem, 35vw, 28rem);
+        border-radius: 1.7rem;
+      }
+
+      .gallery-card div {
+        position: absolute;
+        inset: auto 1.2rem 1.2rem;
+        z-index: 1;
+        border-radius: 1.2rem;
+        padding: 1rem;
+        background: rgba(17, 17, 17, 0.5);
+        color: #fff;
+      }
+
+      .gallery-card h3 {
+        color: #fff;
+      }
+
+      .gallery-card p {
+        color: rgba(255, 255, 255, 0.76);
+      }
+
+      .final {
+        width: min(100%, 62rem);
+        margin: 0 auto;
+        padding: clamp(1.5rem, 5vw, 4rem);
+        text-align: center;
+        background:
+          radial-gradient(circle at 50% 0%, rgba(154, 0, 2, 0.14), transparent 26rem),
+          color-mix(in srgb, var(--surface) 92%, transparent);
+      }
+
+      .final p {
+        margin-inline: auto;
+      }
+
+      .final-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 2rem;
+      }
+
+      footer {
+        display: grid;
+        width: min(100%, 78rem);
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        align-items: center;
+        gap: 1rem;
+        margin: 0 auto;
+        padding: 2rem 1rem 7rem;
+        border-top: 1px solid var(--hairline);
+      }
+
+      .footer-brand {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+      }
+
+      .footer-brand strong {
+        font-weight: 900;
+      }
+
+      .footer-brand p,
+      .rights {
+        margin: 0.2rem 0 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+        font-weight: 700;
+        line-height: 1.6;
+      }
+
+      .social {
+        display: flex;
+        gap: 0.5rem;
+      }
+
+      .rights {
+        justify-self: end;
+        text-align: end;
+      }
+
+      .dock {
+        position: fixed;
+        right: max(1rem, env(safe-area-inset-right));
+        bottom: max(1rem, env(safe-area-inset-bottom));
+        left: max(1rem, env(safe-area-inset-left));
+        z-index: 70;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        gap: 0.65rem;
+        border: 1px solid var(--hairline);
+        border-radius: 999px;
+        padding: 0.55rem;
+        background: color-mix(in srgb, var(--surface-strong) 82%, transparent);
+        box-shadow: 0 18px 48px rgba(17, 17, 17, 0.16);
+        backdrop-filter: blur(10px) saturate(1.04);
+      }
+
+      .dock a {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .dock .join {
+        min-height: 3rem;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1), transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+        transition-delay: var(--reveal-delay, 0ms);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .card.reveal.is-visible:hover,
+      .committee.reveal.is-visible:hover,
+      .stat.reveal.is-visible:hover {
+        transform: translateY(-6px) scale(1.015);
+      }
+
+      @keyframes reveal {
+        from {
+          opacity: 0;
+          transform: translateY(18px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes imageBreath {
+        from {
+          transform: scale(1);
+        }
+        to {
+          transform: scale(1.035);
+        }
+      }
+
+      @keyframes logoFloat {
+        0%,
+        100% {
+          transform: translateY(0) rotate(0deg);
+        }
+        50% {
+          transform: translateY(-3px) rotate(-1deg);
+        }
+      }
+
+      @keyframes labelScan {
+        0%,
+        52% {
+          transform: translateX(0) skewX(-18deg);
+          opacity: 0;
+        }
+        64% {
+          opacity: 1;
+        }
+        86%,
+        100% {
+          transform: translateX(520%) skewX(-18deg);
+          opacity: 0;
+        }
+      }
+
+      @keyframes titleSweep {
+        0%,
+        58% {
+          transform: translateX(120%) skewX(-15deg);
+          opacity: 0;
+        }
+        70% {
+          opacity: 0.12;
+        }
+        92%,
+        100% {
+          transform: translateX(-120%) skewX(-15deg);
+          opacity: 0;
+        }
+      }
+
+      @keyframes heroOrb {
+        from {
+          transform: translate3d(0, 0, 0) scale(0.92);
+        }
+        to {
+          transform: translate3d(22px, -18px, 0) scale(1.08);
+        }
+      }
+
+      @keyframes cardFloat {
+        from {
+          transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+        to {
+          transform: translate3d(0, -8px, 0) rotate(-0.6deg);
+        }
+      }
+
+      @keyframes miniFloatOne {
+        from {
+          transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+        to {
+          transform: translate3d(8px, -10px, 0) rotate(1.2deg);
+        }
+      }
+
+      @keyframes miniFloatTwo {
+        from {
+          transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+        to {
+          transform: translate3d(-7px, 9px, 0) rotate(-1deg);
+        }
+      }
+
+      @keyframes cardSweep {
+        from {
+          transform: translateX(115%) skewX(-18deg);
+        }
+        to {
+          transform: translateX(-115%) skewX(-18deg);
+        }
+      }
+
+      @keyframes iconFloat {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-4px);
+        }
+      }
+
+      @keyframes statPop {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        45% {
+          transform: scale(1.06);
+        }
+      }
+
+      @keyframes joinPulse {
+        0%,
+        100% {
+          box-shadow: 0 0 21px rgba(154, 0, 2, 0.36), 0 18px 44px rgba(17, 17, 17, 0.18);
+        }
+        50% {
+          box-shadow: 0 0 31px rgba(154, 0, 2, 0.55), 0 22px 54px rgba(17, 17, 17, 0.2);
+        }
+      }
+
+      @keyframes joinShine {
+        0%,
+        42% {
+          transform: translateX(-170%) skewX(-18deg);
+        }
+        72%,
+        100% {
+          transform: translateX(430%) skewX(-18deg);
+        }
+      }
+
+      @keyframes clickRipple {
+        from {
+          opacity: 0.75;
+          transform: scale(0.35);
+        }
+        to {
+          opacity: 0;
+          transform: scale(1.45);
+        }
+      }
+
+      @keyframes successFlash {
+        0%,
+        100% {
+          filter: brightness(1);
+        }
+        48% {
+          filter: brightness(1.18);
+        }
+      }
+
+      @keyframes contactTease {
+        0% {
+          opacity: 1;
+          transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(0) rotate(0deg) scale(1);
+        }
+        38% {
+          opacity: 0.62;
+          transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(115vh) rotate(-10deg) scale(0.84);
+        }
+        54% {
+          opacity: 0;
+          transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(115vh) rotate(-10deg) scale(0.84);
+        }
+        55% {
+          opacity: 0;
+          transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(-2.2rem) rotate(3deg) scale(0.98);
+        }
+        78% {
+          opacity: 1;
+          transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(0.35rem) rotate(0deg) scale(1.03);
+        }
+        100% {
+          opacity: 1;
+          transform: translate3d(var(--mx, 0px), var(--my, 0px), 0) translateY(0) rotate(0deg) scale(1);
+        }
+      }
+
+      @keyframes swordTrace {
+        0%,
+        58%,
+        100% {
+          opacity: 0;
+          stroke-dashoffset: 520;
+        }
+        12% {
+          opacity: 0.14;
+        }
+        25% {
+          opacity: 0.42;
+          stroke-dashoffset: 0;
+        }
+        42% {
+          opacity: 0;
+          stroke-dashoffset: -120;
+        }
+      }
+
+      @keyframes ambientGlow {
+        from {
+          opacity: 0.2;
+          transform: translate3d(0, 0, 0) scale(0.96);
+        }
+        to {
+          opacity: 0.4;
+          transform: translate3d(-10px, 8px, 0) scale(1.04);
+        }
+      }
+
+      @keyframes marquee {
+        from {
+          transform: translate3d(0, 0, 0);
+        }
+        to {
+          transform: translate3d(-50%, 0, 0);
+        }
+      }
+
+      @media (max-width: 1180px) {
+        .links {
+          display: none;
+        }
+      }
+
+      @media (max-width: 900px) {
+        .hero-grid,
+        .impact-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          padding-top: 3.4rem;
+        }
+
+        .visual {
+          min-height: 30rem;
+        }
+
+        .feature-grid,
+        .stats-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .bento {
+          grid-template-columns: 1fr;
+        }
+
+        .wide,
+        .tight {
+          grid-column: auto;
+        }
+
+        footer {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+
+        .footer-brand,
+        .social {
+          justify-content: center;
+        }
+
+        .rights {
+          justify-self: center;
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .nav {
+          padding: 0.75rem;
+        }
+
+        .nav-inner {
+          min-height: 4.25rem;
+          gap: 0.55rem;
+          border-radius: 1.45rem;
+          padding: 0.55rem;
+          backdrop-filter: blur(7px) saturate(1.02);
+        }
+
+        .brand > div {
+          max-width: min(42vw, 12rem);
+        }
+
+        .brand strong {
+          font-size: 0.86rem;
+        }
+
+        .brand span,
+        .nav .join {
+          display: none;
+        }
+
+        .round {
+          min-height: 2.55rem;
+          padding: 0 0.75rem;
+        }
+
+        .round.icon {
+          width: 2.55rem;
+        }
+
+        .hero {
+          padding: 2.6rem 1rem 4rem;
+        }
+
+        .title-glow {
+          inset: 7rem 4% auto auto;
+          width: 82vw;
+          height: 18rem;
+          opacity: 0.26;
+        }
+
+        .sword-trail {
+          inset: 6rem -35vw auto;
+          width: 170vw;
+          height: 18rem;
+          opacity: 0.3;
+        }
+
+        .hero .reveal:first-child {
+          max-width: 100%;
+          text-align: center;
+        }
+
+        .eyebrow {
+          max-width: 100%;
+          justify-content: center;
+          white-space: normal;
+          text-align: center;
+          font-size: 0.68rem;
+          line-height: 1.45;
+        }
+
+        h1 {
+          max-width: 100%;
+          font-size: clamp(2.2rem, 11.5vw, 3.55rem);
+          line-height: 1.08;
+        }
+
+        .lead {
+          max-width: 100%;
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .hero-actions {
+          display: none;
+        }
+
+        .note {
+          margin-top: 1.35rem;
+          border-radius: 1.25rem;
+          padding: 1rem;
+          text-align: start;
+        }
+
+        .visual {
+          min-height: 25rem;
+        }
+
+        .main-img {
+          inset: 1rem 0 2.5rem 0;
+          border-radius: 1.7rem;
+        }
+
+        .mini-img {
+          height: 10rem;
+          border-radius: 1.15rem;
+        }
+
+        .section {
+          padding: 4.5rem 1rem;
+        }
+
+        .marquee {
+          overflow: hidden;
+          padding-bottom: 0.5rem;
+          mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+
+        .marquee-track {
+          animation-duration: 34s;
+          padding-inline: 0;
+          will-change: transform;
+        }
+
+        .gallery-card {
+          flex-basis: 78vw;
+          height: 24rem;
+        }
+
+        .join.auto-cycle .join-default {
+          animation: joinDefaultCycle 4s ease-in-out infinite;
+        }
+
+        .join.auto-cycle .join-hover {
+          animation: joinHoverCycle 4s ease-in-out infinite;
+        }
+
+        .dock {
+          display: flex;
+        }
+      }
+
+      @media (max-width: 380px) {
+        .brand > div {
+          max-width: 34vw;
+        }
+
+        .round span {
+          display: none;
+        }
+
+        .round:not(.icon) {
+          width: 2.55rem;
+          padding: 0;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.001ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.001ms !important;
+        }
+
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="site">
+      <header class="nav">
+        <nav class="nav-inner">
+          <a class="brand" href="#home">
+            <span class="logo"><img src="resalaa-logo.jpg" alt="شعار نشاط دروس التقوية" /></span>
+            <div>
+              <strong data-ar="دروس تقوية مصر الجديدة" data-en="Resala Heliopolis Classes">دروس تقوية مصر الجديدة</strong>
+              <span data-ar="جمعية رسالة للأعمال الخيرية" data-en="Resala Charity Organization">جمعية رسالة للأعمال الخيرية</span>
+            </div>
+          </a>
+          <div class="links">
+            <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+            <a href="#story" data-ar="القصة" data-en="Story">القصة</a>
+            <a href="#impact" data-ar="الأثر" data-en="Impact">الأثر</a>
+            <a href="#committees" data-ar="اللجان" data-en="Committees">اللجان</a>
+            <a href="#gallery" data-ar="الصور" data-en="Gallery">الصور</a>
+          </div>
+          <div class="actions">
+            <button class="round" type="button" id="langBtn" aria-label="تغيير اللغة">EN</button>
+            <button class="round icon" type="button" id="themeBtn" aria-label="تغيير الثيم">☾</button>
+            <a class="join" href="https://docs.google.com/forms/d/e/1FAIpQLScfJ22oah9RIVzKE4KVuNnpC-5qYJodRvrcqXUUWLCLkdmuHQ/viewform?usp=dialog" target="_blank" rel="noreferrer">
+              <span class="join-ripple"></span>
+              <i>↖</i>
+              <span class="join-label">
+                <span class="join-default" data-ar="انضم الآن" data-en="Join Now">انضم الآن</span>
+                <span class="join-hover" data-ar="ابدأ رحلتك" data-en="Start Journey">ابدأ رحلتك</span>
+              </span>
+            </a>
+          </div>
+        </nav>
+      </header>
+
+      <section id="home" class="hero">
+        <div class="hero-ambient" aria-hidden="true">
+          <span class="title-glow"></span>
+          <svg class="sword-trail" viewBox="0 0 1200 420" preserveAspectRatio="none">
+            <defs>
+              <filter id="trailGlow" x="-20%" y="-60%" width="140%" height="220%">
+                <feGaussianBlur stdDeviation="7" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <path class="trail-glow" d="M110 260 C310 120, 520 118, 745 208 S1025 305, 1150 145" />
+            <path class="trail-core" d="M110 260 C310 120, 520 118, 745 208 S1025 305, 1150 145" />
+            <path class="trail-glow trail-delay" d="M40 130 C250 210, 458 255, 670 176 S980 44, 1180 104" />
+            <path class="trail-core trail-delay" d="M40 130 C250 210, 458 255, 670 176 S980 44, 1180 104" />
+          </svg>
+        </div>
+        <div class="hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">✦ Resala Heliopolis Impact Experience</span>
+            <h1 data-ar="تجربة تطوعية بتتحرك بقلب ونظام" data-en="A volunteer experience led by heart and structure">تجربة تطوعية بتتحرك بقلب ونظام</h1>
+            <p class="lead" data-ar="وسط فريق رسالة، هتتعلم وتساعد وتشارك في تجربة تعليمية منظمة فيها مسؤولية، ناس قريبة، وأثر حقيقي في حياة الطلاب." data-en="With Resala, you learn, support, and join an organized educational experience built around responsibility, warm teamwork, and real student impact.">وسط فريق رسالة، هتتعلم وتساعد وتشارك في تجربة تعليمية منظمة فيها مسؤولية، ناس قريبة، وأثر حقيقي في حياة الطلاب.</p>
+            <div class="hero-actions">
+              <a class="join" href="https://docs.google.com/forms/d/e/1FAIpQLScfJ22oah9RIVzKE4KVuNnpC-5qYJodRvrcqXUUWLCLkdmuHQ/viewform?usp=dialog" target="_blank" rel="noreferrer"><span class="join-ripple"></span><i>↖</i><span class="join-label"><span class="join-default" data-ar="انضم الآن" data-en="Join Now">انضم الآن</span><span class="join-hover" data-ar="ابدأ رحلتك" data-en="Start Journey">ابدأ رحلتك</span></span></a>
+              <a class="soft" href="https://wa.me/201064538334" target="_blank" rel="noreferrer" data-ar="تواصل مباشر" data-en="Direct Contact">تواصل مباشر</a>
+            </div>
+            <div class="note">
+              <span>RESALA</span>
+              <p data-ar="كل مجهود هنا بيقرب طالب من فرصة أفضل ودعم أهدأ." data-en="Every effort here brings a student closer to better support and a calmer chance.">كل مجهود هنا بيقرب طالب من فرصة أفضل ودعم أهدأ.</p>
+            </div>
+          </div>
+          <div class="visual reveal">
+            <figure class="main-img">
+              <img src="assets/resalaa-hero-photo.jpg" alt="متطوعون يساعدون الطلاب" />
+              <span class="img-overlay"></span>
+            </figure>
+            <figure class="mini-img mini-one">
+              <img src="assets/resalaa-team-photo.jpg" alt="فريق متعاون" />
+              <span class="img-overlay"></span>
+            </figure>
+            <figure class="mini-img mini-two">
+              <img src="assets/resalaa-activity-photo.jpg" alt="أنشطة وتنظيم" />
+              <span class="img-overlay"></span>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="section-eyebrow" data-ar="الفكرة" data-en="The Idea">الفكرة</span>
+            <h2 data-ar="مشروع تعليمي بروح إنسانية وتنظيم واضح" data-en="A human educational project with a clear system">مشروع تعليمي بروح إنسانية وتنظيم واضح</h2>
+            <p data-ar="هدفنا إن كل متطوع يعيش تجربة مفيدة، يتعلم منها، ويشارك في أثر حقيقي من غير تعقيد أو عشوائية. كل تفصيلة معمولة علشان الطالب يحس بالدعم والمتطوع يحس بقيمة دوره." data-en="We want every volunteer to live a useful experience, learn from it, and take part in real impact without confusion or randomness.">هدفنا إن كل متطوع يعيش تجربة مفيدة، يتعلم منها، ويشارك في أثر حقيقي من غير تعقيد أو عشوائية. كل تفصيلة معمولة علشان الطالب يحس بالدعم والمتطوع يحس بقيمة دوره.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="card reveal"><span class="icon-tile">♡</span><h3 data-ar="روح قريبة" data-en="Human warmth">روح قريبة</h3><p data-ar="تجربة فيها ناس بتسمع، تساعد، وتتعامل مع الطالب والمتطوع باحترام وهدوء." data-en="A place where people listen, support, and treat students and volunteers with respect.">تجربة فيها ناس بتسمع، تساعد، وتتعامل مع الطالب والمتطوع باحترام وهدوء.</p></article>
+            <article class="card reveal"><span class="icon-tile">✓</span><h3 data-ar="تعليم مؤثر" data-en="Meaningful learning">تعليم مؤثر</h3><p data-ar="مش بس شرح؛ إحنا بنحاول نخلي الطالب يحس إن فيه حد واقف جنبه وبيشجعه." data-en="Not only teaching; we help students feel that someone is standing beside them.">مش بس شرح؛ إحنا بنحاول نخلي الطالب يحس إن فيه حد واقف جنبه وبيشجعه.</p></article>
+            <article class="card reveal"><span class="icon-tile">▦</span><h3 data-ar="نظام واضح" data-en="Clear structure">نظام واضح</h3><p data-ar="كل يوم له ترتيب، وكل لجنة لها دور، علشان التجربة تفضل مريحة وسهلة." data-en="Every day has a flow, and every committee has a role, keeping the experience smooth.">كل يوم له ترتيب، وكل لجنة لها دور، علشان التجربة تفضل مريحة وسهلة.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="impact" class="section">
+        <div class="impact-grid">
+          <div class="section-head reveal">
+            <span class="section-eyebrow" data-ar="الأثر" data-en="Impact">الأثر</span>
+            <h2 data-ar="أرقام هادئة، وراها مجهود كبير" data-en="Quiet numbers backed by serious effort">أرقام هادئة، وراها مجهود كبير</h2>
+            <p data-ar="الأثر الحقيقي مش في الرقم بس؛ هو في حصة اتشرحت، طالب اتشجع، وفريق اختار يكمّل اليوم بإحساس ومسؤولية." data-en="Impact is not only a number. It is a delivered lesson, a supported student, and a team that chooses to show up with care and responsibility.">الأثر الحقيقي مش في الرقم بس؛ هو في حصة اتشرحت، طالب اتشجع، وفريق اختار يكمّل اليوم بإحساس ومسؤولية.</p>
+          </div>
+          <div class="stats-grid">
+            <article class="stat reveal"><strong>+5000</strong><span data-ar="طالب استفاد" data-en="Supported students">طالب استفاد</span></article>
+            <article class="stat reveal"><strong>+120</strong><span data-ar="متطوع مشارك" data-en="Active volunteers">متطوع مشارك</span></article>
+            <article class="stat reveal"><strong>+15</strong><span data-ar="جامعة ومدرسة" data-en="Schools and universities">جامعة ومدرسة</span></article>
+            <article class="stat reveal"><strong>+10</strong><span data-ar="سنوات عطاء" data-en="Years of giving">سنوات عطاء</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="committees" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="section-eyebrow" data-ar="اللجان" data-en="Committees">اللجان</span>
+            <h2 data-ar="كل لجنة لها دور واضح في تجربة واحدة متكاملة" data-en="Every committee has a clear role in one complete experience">كل لجنة لها دور واضح في تجربة واحدة متكاملة</h2>
+            <p data-ar="النظام هنا مش شكلي. كل لجنة بتشتغل في اتجاه محدد، وكل اتجاه بيخدم تجربة تعليمية محترمة ومريحة للطلاب والمتطوعين." data-en="The structure is intentional. Each committee moves in a clear direction, and every direction serves a respectful educational experience.">النظام هنا مش شكلي. كل لجنة بتشتغل في اتجاه محدد، وكل اتجاه بيخدم تجربة تعليمية محترمة ومريحة للطلاب والمتطوعين.</p>
+          </div>
+          <div class="bento">
+            <article class="committee wide reveal"><div><span class="icon-tile">◎</span><span class="card-eyebrow" data-ar="الذاكرة والهوية" data-en="Memory and identity">الذاكرة والهوية</span><h3 data-ar="لجنة السوشيال ميديا" data-en="Social Media Committee">لجنة السوشيال ميديا</h3><p data-ar="نوثق اللحظات الحقيقية ونصنع محتوى يليق بروح كل فعالية." data-en="We document real moments and create content that respects the spirit of every event.">نوثق اللحظات الحقيقية ونصنع محتوى يليق بروح كل فعالية.</p></div><ul><li data-ar="تصوير ومونتاج للحظات المؤثرة." data-en="Photo and video for meaningful moments.">تصوير ومونتاج للحظات المؤثرة.</li><li data-ar="تصميم وكتابة تعبر عن هوية الحدث." data-en="Design and writing for event identity.">تصميم وكتابة تعبر عن هوية الحدث.</li></ul></article>
+            <article class="committee tight reveal"><div><span class="icon-tile">▦</span><span class="card-eyebrow" data-ar="هدوء التفاصيل" data-en="Calm details">هدوء التفاصيل</span><h3 data-ar="لجنة التنظيم" data-en="Organization Committee">لجنة التنظيم</h3><p data-ar="تجهيز القاعات، استقبال الطلاب والمدرسين، ومتابعة الحضور لضمان يوم سلس." data-en="Room setup, student and teacher reception, attendance follow-up, and a smooth day flow.">تجهيز القاعات، استقبال الطلاب والمدرسين، ومتابعة الحضور لضمان يوم سلس.</p></div><ul><li data-ar="فريق ميداني لإدارة المكان." data-en="Field team for space management.">فريق ميداني لإدارة المكان.</li><li data-ar="فريق متابعة للتنسيق والرد." data-en="Online team for coordination.">فريق متابعة للتنسيق والرد.</li></ul></article>
+            <article class="committee tight reveal"><div><span class="icon-tile">✦</span><span class="card-eyebrow" data-ar="طاقة وراحة" data-en="Energy and comfort">طاقة وراحة</span><h3 data-ar="اللجنة الترفيهية والسلوكية" data-en="Behavioral and Activities Committee">اللجنة الترفيهية والسلوكية</h3><p data-ar="نخلق مساحة آمنة ونضيف أنشطة خفيفة تساعد الطلاب والمتطوعين يكملوا بحماس." data-en="We create a safe space and light activities that help students and volunteers continue.">نخلق مساحة آمنة ونضيف أنشطة خفيفة تساعد الطلاب والمتطوعين يكملوا بحماس.</p></div><ul><li data-ar="دعم سلوكي ونفسي محترم." data-en="Respectful behavioral support.">دعم سلوكي ونفسي محترم.</li><li data-ar="مسابقات وفعاليات وتجديد طاقة." data-en="Events, contests, and renewed energy.">مسابقات وفعاليات وتجديد طاقة.</li></ul></article>
+            <article class="committee wide reveal"><div><span class="icon-tile">☰</span><span class="card-eyebrow" data-ar="فريق أقوى" data-en="Stronger teams">فريق أقوى</span><h3 data-ar="لجنة الموارد البشرية HR" data-en="Human Resources Committee">لجنة الموارد البشرية HR</h3><p data-ar="اختيار المتطوعين بعناية، توضيح الأدوار، ودعم احتياجات الفعاليات." data-en="We select volunteers carefully, clarify roles, and support event needs.">اختيار المتطوعين بعناية، توضيح الأدوار، ودعم احتياجات الفعاليات.</p></div><ul><li data-ar="توجيه واضح لكل متطوع." data-en="Clear guidance for each volunteer.">توجيه واضح لكل متطوع.</li><li data-ar="دعم لوجستي وأنشطة للفريق." data-en="Logistics and team activities.">دعم لوجستي وأنشطة للفريق.</li></ul></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <span class="section-eyebrow" data-ar="روح المكان" data-en="Atmosphere">روح المكان</span>
+            <h2 data-ar="صور دافئة، واقعية، ومترتبة بنفس الهوية" data-en="Warm, realistic visuals with one cohesive identity">صور دافئة، واقعية، ومترتبة بنفس الهوية</h2>
+            <p data-ar="المعرض معمول ليحافظ على روح التجربة: تعليم، تنظيم، تعاون، ولحظات بسيطة فيها صدق وحركة." data-en="The gallery keeps the soul of the experience: learning, organization, teamwork, and simple moments that feel honest.">المعرض معمول ليحافظ على روح التجربة: تعليم، تنظيم، تعاون، ولحظات بسيطة فيها صدق وحركة.</p>
+          </div>
+        </div>
+        <div class="marquee">
+          <div class="marquee-track">
+            <article class="gallery-card"><img src="assets/resalaa-hero-photo.jpg" alt="شرح قريب" /><span class="img-overlay"></span><div><h3 data-ar="شرح قريب" data-en="Close teaching">شرح قريب</h3><p data-ar="لحظة تعليم هادئة بتدي الطالب ثقة." data-en="A calm learning moment that builds confidence.">لحظة تعليم هادئة بتدي الطالب ثقة.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-team-photo.jpg" alt="فريق واحد" /><span class="img-overlay"></span><div><h3 data-ar="فريق واحد" data-en="One team">فريق واحد</h3><p data-ar="ناس بتكمل بعض علشان اليوم يطلع مضبوط." data-en="People completing each other for a smoother day.">ناس بتكمل بعض علشان اليوم يطلع مضبوط.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-activity-photo.jpg" alt="تنظيم وراحة" /><span class="img-overlay"></span><div><h3 data-ar="تنظيم وراحة" data-en="Organized comfort">تنظيم وراحة</h3><p data-ar="تفاصيل بسيطة بتخلي المكان أهدأ." data-en="Simple details that make the space calmer.">تفاصيل بسيطة بتخلي المكان أهدأ.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-hero-photo.jpg" alt="أثر واضح" /><span class="img-overlay"></span><div><h3 data-ar="أثر واضح" data-en="Visible impact">أثر واضح</h3><p data-ar="كل مجهود صغير بيجمع صورة أكبر." data-en="Small efforts building a bigger picture.">كل مجهود صغير بيجمع صورة أكبر.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-team-photo.jpg" alt="روح طيبة" /><span class="img-overlay"></span><div><h3 data-ar="روح طيبة" data-en="Good spirit">روح طيبة</h3><p data-ar="تجربة فيها تعليم ومسؤولية وانتماء." data-en="Learning, responsibility, and belonging.">تجربة فيها تعليم ومسؤولية وانتماء.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-hero-photo.jpg" alt="شرح قريب" /><span class="img-overlay"></span><div><h3 data-ar="شرح قريب" data-en="Close teaching">شرح قريب</h3><p data-ar="لحظة تعليم هادئة بتدي الطالب ثقة." data-en="A calm learning moment that builds confidence.">لحظة تعليم هادئة بتدي الطالب ثقة.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-team-photo.jpg" alt="فريق واحد" /><span class="img-overlay"></span><div><h3 data-ar="فريق واحد" data-en="One team">فريق واحد</h3><p data-ar="ناس بتكمل بعض علشان اليوم يطلع مضبوط." data-en="People completing each other for a smoother day.">ناس بتكمل بعض علشان اليوم يطلع مضبوط.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-activity-photo.jpg" alt="تنظيم وراحة" /><span class="img-overlay"></span><div><h3 data-ar="تنظيم وراحة" data-en="Organized comfort">تنظيم وراحة</h3><p data-ar="تفاصيل بسيطة بتخلي المكان أهدأ." data-en="Simple details that make the space calmer.">تفاصيل بسيطة بتخلي المكان أهدأ.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-hero-photo.jpg" alt="أثر واضح" /><span class="img-overlay"></span><div><h3 data-ar="أثر واضح" data-en="Visible impact">أثر واضح</h3><p data-ar="كل مجهود صغير بيجمع صورة أكبر." data-en="Small efforts building a bigger picture.">كل مجهود صغير بيجمع صورة أكبر.</p></div></article>
+            <article class="gallery-card"><img src="assets/resalaa-team-photo.jpg" alt="روح طيبة" /><span class="img-overlay"></span><div><h3 data-ar="روح طيبة" data-en="Good spirit">روح طيبة</h3><p data-ar="تجربة فيها تعليم ومسؤولية وانتماء." data-en="Learning, responsibility, and belonging.">تجربة فيها تعليم ومسؤولية وانتماء.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="final reveal">
+          <span class="section-eyebrow" data-ar="ابدأ بخطوة" data-en="Start Here">ابدأ بخطوة</span>
+          <h2 data-ar="لو عايز تشارك في حاجة لها أثر، الباب مفتوح." data-en="If you want to take part in meaningful impact, the door is open.">لو عايز تشارك في حاجة لها أثر، الباب مفتوح.</h2>
+          <p data-ar="التطوع هنا مش مجرد مهمة. هو تجربة فيها تعلم، مسؤولية، وناس بتكمل بعض علشان كل طالب يلاقي فرصة ودعم." data-en="Volunteering here is not just a task. It is learning, responsibility, and a team that completes each other so students find support.">التطوع هنا مش مجرد مهمة. هو تجربة فيها تعلم، مسؤولية، وناس بتكمل بعض علشان كل طالب يلاقي فرصة ودعم.</p>
+          <div class="final-actions">
+            <a class="join" href="https://docs.google.com/forms/d/e/1FAIpQLScfJ22oah9RIVzKE4KVuNnpC-5qYJodRvrcqXUUWLCLkdmuHQ/viewform?usp=dialog" target="_blank" rel="noreferrer"><span class="join-ripple"></span><i>↖</i><span class="join-label"><span class="join-default" data-ar="انضم الآن" data-en="Join Now">انضم الآن</span><span class="join-hover" data-ar="ابدأ رحلتك" data-en="Start Journey">ابدأ رحلتك</span></span></a>
+            <a class="soft" href="https://wa.me/201064538334" target="_blank" rel="noreferrer" data-ar="تواصل مباشر" data-en="Direct Contact">تواصل مباشر</a>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-brand">
+          <span class="logo"><img src="resalaa-logo.jpg" alt="شعار نشاط دروس التقوية" /></span>
+          <div>
+            <strong data-ar="دروس تقوية مصر الجديدة" data-en="Resala Heliopolis Classes">دروس تقوية مصر الجديدة</strong>
+            <p data-ar="نشاط دروس تقوية مصر الجديدة التابع لجمعية رسالة للأعمال الخيرية." data-en="Heliopolis educational classes activity by Resala Charity Organization.">نشاط دروس تقوية مصر الجديدة التابع لجمعية رسالة للأعمال الخيرية.</p>
+          </div>
+        </div>
+        <div class="social">
+          <a class="round icon" href="https://www.facebook.com/profile.php?id=100093589384827" target="_blank" rel="noreferrer" aria-label="Facebook">f</a>
+          <a class="round icon" href="https://wa.me/201064538334" target="_blank" rel="noreferrer" aria-label="WhatsApp">☏</a>
+        </div>
+        <p class="rights" data-ar="© 2026 جميع الحقوق محفوظة لنشاط دروس تقوية مصر الجديدة" data-en="© 2026 All rights reserved for Resala Heliopolis Classes">© 2026 جميع الحقوق محفوظة لنشاط دروس تقوية مصر الجديدة</p>
+      </footer>
+
+      <div class="dock">
+        <a href="https://wa.me/201064538334" target="_blank" rel="noreferrer" data-ar="تواصل مباشر" data-en="Direct Contact">تواصل مباشر</a>
+        <a class="join" href="https://docs.google.com/forms/d/e/1FAIpQLScfJ22oah9RIVzKE4KVuNnpC-5qYJodRvrcqXUUWLCLkdmuHQ/viewform?usp=dialog" target="_blank" rel="noreferrer"><span class="join-ripple"></span><i>↖</i><span class="join-label"><span class="join-default" data-ar="انضم الآن" data-en="Join Now">انضم الآن</span><span class="join-hover" data-ar="ابدأ رحلتك" data-en="Start Journey">ابدأ رحلتك</span></span></a>
+      </div>
+    </main>
+
+    <script>
+      const root = document.documentElement;
+      const langBtn = document.getElementById("langBtn");
+      const themeBtn = document.getElementById("themeBtn");
+      let locale = "ar";
+      let theme = "light";
+
+      function applyLocale(nextLocale) {
+        locale = nextLocale;
+        root.lang = locale;
+        root.dir = locale === "ar" ? "rtl" : "ltr";
+        langBtn.textContent = locale === "ar" ? "EN" : "AR";
+        document.querySelectorAll("[data-ar][data-en]").forEach((node) => {
+          node.textContent = node.dataset[locale];
+        });
+      }
+
+      function applyTheme(nextTheme) {
+        theme = nextTheme;
+        root.dataset.theme = theme;
+        themeBtn.textContent = theme === "light" ? "☾" : "☀";
+      }
+
+      langBtn.addEventListener("click", () => applyLocale(locale === "ar" ? "en" : "ar"));
+      themeBtn.addEventListener("click", () => applyTheme(theme === "light" ? "dark" : "light"));
+
+      const mobileJoinQuery = window.matchMedia("(max-width: 640px)");
+
+      function syncJoinAutoCycle() {
+        document.querySelectorAll(".join").forEach((button) => {
+          button.classList.toggle("auto-cycle", mobileJoinQuery.matches);
+        });
+      }
+
+      syncJoinAutoCycle();
+      mobileJoinQuery.addEventListener?.("change", syncJoinAutoCycle);
+
+      const revealItems = Array.from(document.querySelectorAll(".reveal"));
+      const countedStats = new WeakSet();
+
+      revealItems.forEach((item, index) => {
+        item.style.setProperty("--reveal-delay", `${Math.min((index % 6) * 45, 225)}ms`);
+      });
+
+      function animateStat(stat) {
+        const number = stat.querySelector("strong");
+        if (!number || countedStats.has(number)) return;
+
+        const raw = number.textContent.trim();
+        const target = Number(raw.replace(/[^\d]/g, ""));
+        if (!Number.isFinite(target)) return;
+
+        countedStats.add(number);
+        stat.classList.add("is-counting");
+
+        const prefix = raw.includes("+") ? "+" : "";
+        const duration = 920;
+        const startTime = performance.now();
+
+        function tick(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          number.textContent = `${prefix}${Math.round(target * eased).toLocaleString("en-US")}`;
+
+          if (progress < 1) {
+            requestAnimationFrame(tick);
+            return;
+          }
+
+          number.textContent = `${prefix}${target.toLocaleString("en-US")}`;
+          window.setTimeout(() => stat.classList.remove("is-counting"), 260);
+        }
+
+        requestAnimationFrame(tick);
+      }
+
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (!entry.isIntersecting) return;
+              entry.target.classList.add("is-visible");
+              if (entry.target.classList.contains("stat")) animateStat(entry.target);
+              observer.unobserve(entry.target);
+            });
+          },
+          { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
+        );
+
+        revealItems.forEach((item) => revealObserver.observe(item));
+      } else {
+        revealItems.forEach((item) => {
+          item.classList.add("is-visible");
+          if (item.classList.contains("stat")) animateStat(item);
+        });
+      }
+
+      function updateScrollState() {
+        root.classList.toggle("is-scrolled", window.scrollY > 18);
+        const maxScroll = Math.max(1, root.scrollHeight - window.innerHeight);
+        root.style.setProperty("--scroll-progress", Math.min(window.scrollY / maxScroll, 1).toFixed(4));
+      }
+
+      const magneticSelector = ".join, .soft, .round";
+      const hasFinePointer = window.matchMedia("(pointer: fine)").matches;
+
+      document.addEventListener(
+        "pointermove",
+        (event) => {
+          if (!hasFinePointer) return;
+          const target = event.target.closest?.(magneticSelector);
+          if (!target) return;
+          const rect = target.getBoundingClientRect();
+          const x = (event.clientX - (rect.left + rect.width / 2)) * 0.08;
+          const y = (event.clientY - (rect.top + rect.height / 2)) * 0.08;
+          target.style.setProperty("--mx", `${x.toFixed(2)}px`);
+          target.style.setProperty("--my", `${y.toFixed(2)}px`);
+        },
+        { passive: true }
+      );
+
+      document.addEventListener("pointerout", (event) => {
+        const target = event.target.closest?.(magneticSelector);
+        if (!target) return;
+        target.style.setProperty("--mx", "0px");
+        target.style.setProperty("--my", "0px");
+      });
+
+      document.querySelectorAll(".join").forEach((button) => {
+        button.addEventListener("click", () => {
+          button.classList.remove("is-success");
+          void button.offsetWidth;
+          button.classList.add("is-success");
+          window.setTimeout(() => button.classList.remove("is-success"), 320);
+        });
+      });
+
+      document.querySelectorAll('a[href="https://wa.me/201064538334"]:not(.round)').forEach((button) => {
+        let contactTries = 0;
+
+        button.addEventListener("click", (event) => {
+          const isPlainClick = event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
+          if (!isPlainClick) return;
+
+          contactTries += 1;
+          if (contactTries >= 3) return;
+
+          event.preventDefault();
+          button.classList.remove("is-contact-tease");
+          void button.offsetWidth;
+          button.classList.add("is-contact-tease");
+          window.setTimeout(() => button.classList.remove("is-contact-tease"), 840);
+        });
+      });
+
+      let scrollPending = false;
+
+      function requestScrollState() {
+        if (scrollPending) return;
+        scrollPending = true;
+        requestAnimationFrame(() => {
+          updateScrollState();
+          scrollPending = false;
+        });
+      }
+
+      updateScrollState();
+      window.addEventListener("scroll", requestScrollState, { passive: true });
+    </script>
+  </body>
+</html>
